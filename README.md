@@ -21,12 +21,13 @@
 6. npm install pg csv-parse
 7. npm install -D @types/pg
 8. npm pkg set scripts.db:import="tsx scripts/import.ts"
-9. npm run db:import C:\Users\Vivek\Downloads\sample_data.csv  // Import csv file
-10. npm run dev // start service
+9. npm pkg set scripts.start="tsx src/index.ts"
+10. npm run db:import C:\Users\Vivek\Downloads\sample_data.csv  // Import csv file
+11. npm run dev // start service
 
 # Docker
-11. docker compose up -d --build // build image and run container
-12. docker compose cp C:\Users\Vivek\Downloads\sample_data.csv api:/tmp/sample_data.csv // copy sample data file into the container
-13. docker compose exec api npm run db:import /tmp/sample_data.csv  // importing sample data into db
-14. docker ps
-15. docker exec -it 57d0c558c443 /bin/sh
+12. docker compose up -d --build // build image and run container
+13. docker compose cp C:\Users\Vivek\Downloads\sample_data.csv api:/tmp/sample_data.csv // copy sample data file into the container
+14. docker compose exec api npm run db:import /tmp/sample_data.csv  // importing sample data into db
+15. docker ps
+16. docker exec -it 57d0c558c443 /bin/sh
