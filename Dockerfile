@@ -5,6 +5,7 @@ COPY package*.json ./
 RUN npm ci
 
 COPY tsconfig.json ./
+COPY sample_data.csv ./
 COPY src ./src
 COPY scripts ./scripts
 
