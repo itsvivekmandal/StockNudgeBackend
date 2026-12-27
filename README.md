@@ -1,6 +1,6 @@
 1. npm init (initializing)
 2. npm i express dotenv cors
-3. npm install --save-dev typescript @types/express @types/node
+3. npm install --save-dev typescript @types/express @types/node @types/cors
 {
   "compilerOptions": {
     "target": "esnext",
